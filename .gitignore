@@ -1,0 +1,24 @@
+# Local secrets and machine-specific SSH material.
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.ppk
+*.key
+
+# Runtime output and Python-generated files.
+*.log
+**/__pycache__/
+*.py[cod]
+
+# Local 3D/source-artifact files are outside the Backend and LSL repository scope.
+*.glb
+*.blend
+*.blend1
+
+# Local deployment helpers may contain private infrastructure coordinates.
+DEPLOY_BACKEND.md
+deploy/
+deploy_backend.ps1
+deploy_backend_remote.sh
